@@ -1,0 +1,20 @@
+[project]
+name = "fibersoft_pdc_management"
+authors = [{ name = "Fibersoft", email = "info@fibersoft.online" }]
+description = "Post Dated Cheques Management for Fibersoft ERP"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.ruff]
+line-length = 130
+indent-width = 4
+target-version = "py310"
+
+[tool.ruff.format]
+indent-style = "tab"

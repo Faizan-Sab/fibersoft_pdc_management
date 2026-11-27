@@ -1,0 +1,417 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "naming_series:",
+ "creation": "2026-11-27 19:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "original_section",
+  "naming_series",
+  "original_cheque",
+  "company",
+  "transaction_type",
+  "cb_1",
+  "party_type",
+  "party",
+  "party_name",
+  "cb_2",
+  "original_cheque_no",
+  "currency",
+  "original_amount",
+  "original_status",
+  "reason_section",
+  "replacement_date",
+  "replacement_reason",
+  "cb_3",
+  "reason_details",
+  "transfer_allocations",
+  "new_section",
+  "new_cheque_no",
+  "new_instrument_type",
+  "new_bank",
+  "new_bank_branch",
+  "cb_4",
+  "new_bank_account_no",
+  "new_account_title",
+  "new_company_bank_account",
+  "cb_5",
+  "new_cheque_date",
+  "new_maturity_date",
+  "new_amount",
+  "new_cheque_front_image",
+  "new_cheque_back_image",
+  "result_section",
+  "new_cheque",
+  "reversal_journal_entry",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "original_section",
+   "fieldtype": "Section Break",
+   "label": "Original Cheque"
+  },
+  {
+   "default": "PDC-RPL-.YYYY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "PDC-RPL-.YYYY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "original_cheque",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Original Cheque",
+   "options": "Post Dated Cheque",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "original_cheque.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "original_cheque.transaction_type",
+   "fieldname": "transaction_type",
+   "fieldtype": "Data",
+   "label": "Transaction Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "original_cheque.party_type",
+   "fieldname": "party_type",
+   "fieldtype": "Data",
+   "label": "Party Type",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "original_cheque.party",
+   "fieldname": "party",
+   "fieldtype": "Data",
+   "label": "Party",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "original_cheque.party_name",
+   "fieldname": "party_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Party Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "original_cheque.cheque_no",
+   "fieldname": "original_cheque_no",
+   "fieldtype": "Data",
+   "label": "Original Cheque No",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "original_cheque.currency",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "original_cheque.cheque_amount",
+   "fieldname": "original_amount",
+   "fieldtype": "Currency",
+   "label": "Original Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "original_status",
+   "fieldtype": "Data",
+   "label": "Original Status",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "reason_section",
+   "fieldtype": "Section Break",
+   "label": "Replacement"
+  },
+  {
+   "default": "Today",
+   "fieldname": "replacement_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Replacement Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "replacement_reason",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Replacement Reason",
+   "options": "Dishonoured\nRescheduling / Date Change\nAmount Change\nBank Change\nDamaged / Error\nParty Request\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reason_details",
+   "fieldtype": "Small Text",
+   "label": "Reason Details"
+  },
+  {
+   "default": "1",
+   "fieldname": "transfer_allocations",
+   "fieldtype": "Check",
+   "label": "Transfer Invoice Allocations"
+  },
+  {
+   "fieldname": "new_section",
+   "fieldtype": "Section Break",
+   "label": "New Cheque"
+  },
+  {
+   "fieldname": "new_cheque_no",
+   "fieldtype": "Data",
+   "label": "New Cheque Number",
+   "reqd": 1
+  },
+  {
+   "default": "Cross Cheque",
+   "fieldname": "new_instrument_type",
+   "fieldtype": "Select",
+   "label": "Instrument Type",
+   "options": "Cross Cheque\nBearer Cheque\nPay Order\nDemand Draft\nOther"
+  },
+  {
+   "fieldname": "new_bank",
+   "fieldtype": "Link",
+   "label": "Bank Name",
+   "options": "Bank"
+  },
+  {
+   "fieldname": "new_bank_branch",
+   "fieldtype": "Data",
+   "label": "Bank Branch"
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_bank_account_no",
+   "fieldtype": "Data",
+   "label": "Bank Account Number"
+  },
+  {
+   "fieldname": "new_account_title",
+   "fieldtype": "Data",
+   "label": "Account Title"
+  },
+  {
+   "fieldname": "new_company_bank_account",
+   "fieldtype": "Link",
+   "label": "Company Bank Account",
+   "options": "Bank Account"
+  },
+  {
+   "fieldname": "cb_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_cheque_date",
+   "fieldtype": "Date",
+   "label": "Cheque Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "new_maturity_date",
+   "fieldtype": "Date",
+   "label": "Maturity Date"
+  },
+  {
+   "fieldname": "new_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "New Cheque Amount",
+   "options": "currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "new_cheque_front_image",
+   "fieldtype": "Attach Image",
+   "label": "Front Image"
+  },
+  {
+   "fieldname": "new_cheque_back_image",
+   "fieldtype": "Attach Image",
+   "label": "Back Image"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "result_section",
+   "fieldtype": "Section Break",
+   "label": "Result"
+  },
+  {
+   "fieldname": "new_cheque",
+   "fieldtype": "Link",
+   "label": "Replacement Cheque",
+   "no_copy": 1,
+   "options": "Post Dated Cheque",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reversal_journal_entry",
+   "fieldtype": "Link",
+   "label": "Reversal Journal Entry",
+   "no_copy": 1,
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Cheque Replacement",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-11-27 19:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Post Dated Cheques Management",
+ "name": "Cheque Replacement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PDC Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PDC Approver",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PDC Officer",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PDC User",
+   "submit": 0,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PDC Auditor"
+  },
+  {
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PDC Read Only"
+  },
+  {
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "party_name",
+ "track_changes": 1
+}

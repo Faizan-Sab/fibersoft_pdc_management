@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-27 19:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "currency",
+  "cost_center",
+  "cb_1",
+  "pdc_received_account",
+  "pdc_issued_account",
+  "pdc_clearing_account",
+  "cb_2",
+  "bank_charges_account",
+  "withholding_tax_account",
+  "dishonoured_cheque_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "description": "Leave blank to apply to all currencies of the company",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pdc_received_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "PDC Received / Cheques in Hand",
+   "options": "Account"
+  },
+  {
+   "fieldname": "pdc_issued_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "PDC Payable / Issued Cheques",
+   "options": "Account"
+  },
+  {
+   "fieldname": "pdc_clearing_account",
+   "fieldtype": "Link",
+   "label": "Cheques Clearing Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_charges_account",
+   "fieldtype": "Link",
+   "label": "Bank Charges Expense",
+   "options": "Account"
+  },
+  {
+   "fieldname": "withholding_tax_account",
+   "fieldtype": "Link",
+   "label": "Withholding Tax Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "dishonoured_cheque_account",
+   "fieldtype": "Link",
+   "label": "Dishonoured Cheques Account",
+   "options": "Account"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-27 19:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Post Dated Cheques Management",
+ "name": "PDC Account Mapping",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

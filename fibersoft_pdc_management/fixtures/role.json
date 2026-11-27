@@ -1,0 +1,9 @@
+[
+ {"doctype": "Role", "name": "PDC User", "role_name": "PDC User", "desk_access": 1},
+ {"doctype": "Role", "name": "PDC Data Entry", "role_name": "PDC Data Entry", "desk_access": 1},
+ {"doctype": "Role", "name": "PDC Officer", "role_name": "PDC Officer", "desk_access": 1},
+ {"doctype": "Role", "name": "PDC Manager", "role_name": "PDC Manager", "desk_access": 1},
+ {"doctype": "Role", "name": "PDC Approver", "role_name": "PDC Approver", "desk_access": 1},
+ {"doctype": "Role", "name": "PDC Auditor", "role_name": "PDC Auditor", "desk_access": 1},
+ {"doctype": "Role", "name": "PDC Read Only", "role_name": "PDC Read Only", "desk_access": 1}
+]

@@ -1,0 +1,434 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Post Dated Cheques</b></span>\", \"col\": 12}}, {\"id\": \"s0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"PDC Dashboard\", \"col\": 3}}, {\"id\": \"s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Received Cheques\", \"col\": 3}}, {\"id\": \"s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Issued Cheques\", \"col\": 3}}, {\"id\": \"s3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Cheque Deposits\", \"col\": 3}}, {\"id\": \"s4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Cheque Clearance\", \"col\": 3}}, {\"id\": \"s5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Dishonoured Cheques\", \"col\": 3}}, {\"id\": \"s6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Cheque Replacement\", \"col\": 3}}, {\"id\": \"s7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Cheque Return\", \"col\": 3}}, {\"id\": \"s8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Cheque Register\", \"col\": 3}}, {\"id\": \"s9\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Upcoming Maturities\", \"col\": 3}}, {\"id\": \"s10\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Settings\", \"col\": 3}}, {\"id\": \"sp1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"h2\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reports &amp; Masters</b></span>\", \"col\": 12}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Cheque Transactions\", \"col\": 4}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Registers\", \"col\": 4}}, {\"id\": \"c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Maturity & Cash Flow\", \"col\": 4}}, {\"id\": \"c3\", \"type\": \"card\", \"data\": {\"card_name\": \"Exposure & Risk\", \"col\": 4}}, {\"id\": \"c4\", \"type\": \"card\", \"data\": {\"card_name\": \"Clearance & Dishonour\", \"col\": 4}}, {\"id\": \"c5\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}]",
+ "creation": "2026-11-27 12:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "money-coins-1",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Post Dated Cheques",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Transactions",
+   "link_count": 7,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Post Dated Cheque",
+   "link_count": 0,
+   "link_to": "Post Dated Cheque",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Deposit",
+   "link_count": 0,
+   "link_to": "Cheque Deposit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Clearance",
+   "link_count": 0,
+   "link_to": "Cheque Clearance",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Dishonoured Cheque",
+   "link_count": 0,
+   "link_to": "Dishonoured Cheque",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Replacement",
+   "link_count": 0,
+   "link_to": "Cheque Replacement",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Return",
+   "link_count": 0,
+   "link_to": "Cheque Return",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "PDC Event",
+   "link_count": 0,
+   "link_to": "PDC Event",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registers",
+   "link_count": 5,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "PDC Consolidated Register",
+   "link_count": 0,
+   "link_to": "PDC Consolidated Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Received Cheques Report",
+   "link_count": 0,
+   "link_to": "Received Cheques Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Issued Cheques Report",
+   "link_count": 0,
+   "link_to": "Issued Cheques Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Invoice-wise Cheque Allocation",
+   "link_count": 0,
+   "link_to": "Invoice-wise Cheque Allocation",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Cheque Replacement History",
+   "link_count": 0,
+   "link_to": "Cheque Replacement History",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Maturity & Cash Flow",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Upcoming Maturity Report",
+   "link_count": 0,
+   "link_to": "Upcoming Maturity Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Overdue Cheques Report",
+   "link_count": 0,
+   "link_to": "Overdue Cheques Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "PDC Ageing Report",
+   "link_count": 0,
+   "link_to": "PDC Ageing Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "PDC Cash Flow Forecast",
+   "link_count": 0,
+   "link_to": "PDC Cash Flow Forecast",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Exposure & Risk",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Customer-wise PDC Exposure",
+   "link_count": 0,
+   "link_to": "Customer-wise PDC Exposure",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Supplier-wise PDC Obligations",
+   "link_count": 0,
+   "link_to": "Supplier-wise PDC Obligations",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "PDC Party Risk Monitor",
+   "link_count": 0,
+   "link_to": "PDC Party Risk Monitor",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Bank-wise PDC Report",
+   "link_count": 0,
+   "link_to": "Bank-wise PDC Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Clearance & Dishonour",
+   "link_count": 2,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Cheque Clearance Report",
+   "link_count": 0,
+   "link_to": "Cheque Clearance Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Dishonoured Cheques Report",
+   "link_count": 0,
+   "link_to": "Dishonoured Cheques Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 3,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "PDC Settings",
+   "link_count": 0,
+   "link_to": "PDC Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bank",
+   "link_count": 0,
+   "link_to": "Bank",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bank Account",
+   "link_count": 0,
+   "link_to": "Bank Account",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-11-27 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Post Dated Cheques Management",
+ "name": "Post Dated Cheques",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 30.0,
+ "shortcuts": [
+  {
+   "color": "#4c7cf3",
+   "doc_view": "",
+   "label": "PDC Dashboard",
+   "link_to": "pdc-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "#2bb673",
+   "doc_view": "",
+   "label": "Received Cheques",
+   "type": "URL",
+   "url": "/app/post-dated-cheque?transaction_type=Received"
+  },
+  {
+   "color": "#3a4f7a",
+   "doc_view": "",
+   "label": "Issued Cheques",
+   "type": "URL",
+   "url": "/app/post-dated-cheque?transaction_type=Issued"
+  },
+  {
+   "color": "#f5a524",
+   "doc_view": "List",
+   "format": "{} Open",
+   "label": "Cheque Deposits",
+   "link_to": "Cheque Deposit",
+   "stats_filter": "{\"status\":[\"in\",[\"Deposited\",\"Submitted for Clearance\",\"Partially Cleared\",\"Partially Dishonoured\"]]}",
+   "type": "DocType"
+  },
+  {
+   "color": "#22b8c7",
+   "doc_view": "List",
+   "label": "Cheque Clearance",
+   "link_to": "Cheque Clearance",
+   "type": "DocType"
+  },
+  {
+   "color": "#ef5a5a",
+   "doc_view": "List",
+   "format": "{} Open",
+   "label": "Dishonoured Cheques",
+   "link_to": "Dishonoured Cheque",
+   "stats_filter": "{\"docstatus\":1,\"recovery_status\":[\"in\",[\"Pending\",\"Follow-up\",\"Partially Recovered\",\"Legal Action\"]]}",
+   "type": "DocType"
+  },
+  {
+   "color": "#8e6cef",
+   "doc_view": "List",
+   "label": "Cheque Replacement",
+   "link_to": "Cheque Replacement",
+   "type": "DocType"
+  },
+  {
+   "color": "#9aa5b1",
+   "doc_view": "List",
+   "label": "Cheque Return",
+   "link_to": "Cheque Return",
+   "type": "DocType"
+  },
+  {
+   "color": "#4c7cf3",
+   "doc_view": "",
+   "label": "Cheque Register",
+   "link_to": "PDC Consolidated Register",
+   "type": "Report"
+  },
+  {
+   "color": "#e46aa7",
+   "doc_view": "",
+   "label": "Upcoming Maturities",
+   "link_to": "Upcoming Maturity Report",
+   "type": "Report"
+  },
+  {
+   "color": "#9aa5b1",
+   "doc_view": "",
+   "label": "Settings",
+   "link_to": "PDC Settings",
+   "type": "DocType"
+  }
+ ],
+ "title": "Post Dated Cheques"
+}

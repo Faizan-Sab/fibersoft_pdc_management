@@ -1,0 +1,482 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-27 19:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_section",
+  "default_company",
+  "default_currency",
+  "received_naming_series",
+  "issued_naming_series",
+  "cb_g1",
+  "enable_received_cheques",
+  "enable_issued_cheques",
+  "cheque_validity_days",
+  "notification_section",
+  "enable_notifications",
+  "enable_email_alerts",
+  "enable_daily_summary",
+  "create_todo_for_reminders",
+  "cb_n1",
+  "maturity_reminder_days",
+  "notification_recipients",
+  "dishonour_alert_roles",
+  "accounting_section",
+  "accounting_method",
+  "accounting_method_help",
+  "accounts_section",
+  "pdc_received_account",
+  "pdc_issued_account",
+  "pdc_clearing_account",
+  "bank_charges_account",
+  "cb_a1",
+  "withholding_tax_account",
+  "dishonoured_cheque_account",
+  "default_bank_account",
+  "default_cost_center",
+  "reopen_invoices_on_dishonour",
+  "mapping_section",
+  "account_mappings",
+  "workflow_section",
+  "require_approval_receipt",
+  "require_approval_issuance",
+  "require_approval_deposit",
+  "require_approval_clearance",
+  "require_approval_dishonour",
+  "cb_w1",
+  "allow_replacement",
+  "allow_partial_clearance",
+  "allow_multiple_invoice_allocations",
+  "security_section",
+  "restrict_bank_account_visibility",
+  "restrict_cheque_images",
+  "cb_s1",
+  "only_authorized_cancel",
+  "require_cancellation_remarks",
+  "require_dishonour_reason",
+  "risk_section",
+  "risk_dishonour_count",
+  "risk_overdue_count",
+  "cb_r1",
+  "risk_exposure_amount",
+  "risk_concentration_percent",
+  "permission_section",
+  "action_permissions"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_section",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "default_company",
+   "fieldtype": "Link",
+   "label": "Default Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Link",
+   "label": "Default Currency",
+   "options": "Currency"
+  },
+  {
+   "default": "PDC-RCV-.YYYY.-",
+   "fieldname": "received_naming_series",
+   "fieldtype": "Data",
+   "label": "Received Cheque Naming Series"
+  },
+  {
+   "default": "PDC-ISS-.YYYY.-",
+   "fieldname": "issued_naming_series",
+   "fieldtype": "Data",
+   "label": "Issued Cheque Naming Series"
+  },
+  {
+   "fieldname": "cb_g1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_received_cheques",
+   "fieldtype": "Check",
+   "label": "Enable Received Cheques"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_issued_cheques",
+   "fieldtype": "Check",
+   "label": "Enable Issued Cheques"
+  },
+  {
+   "default": "180",
+   "description": "Unresolved cheques older than this (from cheque date) are marked Expired. 0 = never.",
+   "fieldname": "cheque_validity_days",
+   "fieldtype": "Int",
+   "label": "Cheque Validity (Days)"
+  },
+  {
+   "fieldname": "notification_section",
+   "fieldtype": "Section Break",
+   "label": "Notifications"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_notifications",
+   "fieldtype": "Check",
+   "label": "Enable Automatic Notifications"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_email_alerts",
+   "fieldtype": "Check",
+   "label": "Enable Email Alerts"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_daily_summary",
+   "fieldtype": "Check",
+   "label": "Send Daily PDC Summary"
+  },
+  {
+   "fieldname": "create_todo_for_reminders",
+   "fieldtype": "Check",
+   "label": "Assign Reminder To-Do to Responsible User"
+  },
+  {
+   "fieldname": "cb_n1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "7,3,1,0",
+   "description": "Comma separated days before maturity, 0 = on maturity date",
+   "fieldname": "maturity_reminder_days",
+   "fieldtype": "Data",
+   "label": "Maturity Reminder Days"
+  },
+  {
+   "description": "One per line",
+   "fieldname": "notification_recipients",
+   "fieldtype": "Small Text",
+   "label": "Additional Recipients (Users or Emails)"
+  },
+  {
+   "default": "PDC Manager\nAccounts Manager\nSales Manager\nPurchase Manager",
+   "description": "One role per line",
+   "fieldname": "dishonour_alert_roles",
+   "fieldtype": "Small Text",
+   "label": "Dishonour Alert Roles"
+  },
+  {
+   "fieldname": "accounting_section",
+   "fieldtype": "Section Break",
+   "label": "Accounting"
+  },
+  {
+   "default": "PDC clearing account method",
+   "fieldname": "accounting_method",
+   "fieldtype": "Select",
+   "label": "Accounting Method",
+   "options": "Memo-only PDC tracking\nPDC clearing account method\nAdvanced accounting workflow",
+   "reqd": 1
+  },
+  {
+   "fieldname": "accounting_method_help",
+   "fieldtype": "HTML",
+   "label": "Accounting Method Guide"
+  },
+  {
+   "fieldname": "accounts_section",
+   "fieldtype": "Section Break",
+   "label": "Default Accounts"
+  },
+  {
+   "fieldname": "pdc_received_account",
+   "fieldtype": "Link",
+   "label": "PDC Received / Cheques in Hand",
+   "options": "Account"
+  },
+  {
+   "fieldname": "pdc_issued_account",
+   "fieldtype": "Link",
+   "label": "PDC Payable / Issued Cheques",
+   "options": "Account"
+  },
+  {
+   "fieldname": "pdc_clearing_account",
+   "fieldtype": "Link",
+   "label": "Cheques Clearing Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "bank_charges_account",
+   "fieldtype": "Link",
+   "label": "Bank Charges Expense",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cb_a1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "withholding_tax_account",
+   "fieldtype": "Link",
+   "label": "Withholding Tax Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "dishonoured_cheque_account",
+   "fieldtype": "Link",
+   "label": "Dishonoured Cheques Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_bank_account",
+   "fieldtype": "Link",
+   "label": "Default Bank Account",
+   "options": "Bank Account"
+  },
+  {
+   "fieldname": "default_cost_center",
+   "fieldtype": "Link",
+   "label": "Default Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "default": "1",
+   "description": "If unchecked and a Dishonoured Cheques Account is set, dishonoured amounts are moved to that account against the party instead",
+   "fieldname": "reopen_invoices_on_dishonour",
+   "fieldtype": "Check",
+   "label": "Reopen Invoices on Dishonour"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "mapping_section",
+   "fieldtype": "Section Break",
+   "label": "Company / Currency Account Mapping"
+  },
+  {
+   "fieldname": "account_mappings",
+   "fieldtype": "Table",
+   "label": "Account Mappings",
+   "options": "PDC Account Mapping"
+  },
+  {
+   "fieldname": "workflow_section",
+   "fieldtype": "Section Break",
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "require_approval_receipt",
+   "fieldtype": "Check",
+   "label": "Require Approval for Cheque Receipt"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_approval_issuance",
+   "fieldtype": "Check",
+   "label": "Require Approval for Cheque Issuance"
+  },
+  {
+   "fieldname": "require_approval_deposit",
+   "fieldtype": "Check",
+   "label": "Require Approval for Deposits"
+  },
+  {
+   "fieldname": "require_approval_clearance",
+   "fieldtype": "Check",
+   "label": "Require Approval for Clearance"
+  },
+  {
+   "fieldname": "require_approval_dishonour",
+   "fieldtype": "Check",
+   "label": "Require Approval for Dishonour"
+  },
+  {
+   "fieldname": "cb_w1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_replacement",
+   "fieldtype": "Check",
+   "label": "Allow Replacement"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_partial_clearance",
+   "fieldtype": "Check",
+   "label": "Allow Partial Clearance of Deposit Batches"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_multiple_invoice_allocations",
+   "fieldtype": "Check",
+   "label": "Allow Multiple Invoice Allocations"
+  },
+  {
+   "fieldname": "security_section",
+   "fieldtype": "Section Break",
+   "label": "Security"
+  },
+  {
+   "description": "Only bank accounts explicitly permitted to the user (User Permission on Bank Account) can be selected",
+   "fieldname": "restrict_bank_account_visibility",
+   "fieldtype": "Check",
+   "label": "Restrict Bank Account Visibility"
+  },
+  {
+   "description": "Cheque images visible only to PDC Officer, Approver, Manager and Auditor",
+   "fieldname": "restrict_cheque_images",
+   "fieldtype": "Check",
+   "label": "Restrict Cheque Images"
+  },
+  {
+   "fieldname": "cb_s1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "only_authorized_cancel",
+   "fieldtype": "Check",
+   "label": "Allow Only Authorized Users to Cancel"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_cancellation_remarks",
+   "fieldtype": "Check",
+   "label": "Require Remarks for Cancellation"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_dishonour_reason",
+   "fieldtype": "Check",
+   "label": "Require Reason for Dishonour"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "risk_section",
+   "fieldtype": "Section Break",
+   "label": "Risk Monitoring"
+  },
+  {
+   "default": "2",
+   "fieldname": "risk_dishonour_count",
+   "fieldtype": "Int",
+   "label": "Flag after Dishonoured Cheques"
+  },
+  {
+   "default": "3",
+   "fieldname": "risk_overdue_count",
+   "fieldtype": "Int",
+   "label": "Flag after Overdue Cheques"
+  },
+  {
+   "fieldname": "cb_r1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "risk_exposure_amount",
+   "fieldtype": "Currency",
+   "label": "High Exposure Amount (0 = off)"
+  },
+  {
+   "default": "25",
+   "fieldname": "risk_concentration_percent",
+   "fieldtype": "Percent",
+   "label": "Excessive Concentration %"
+  },
+  {
+   "collapsible": 1,
+   "description": "Which roles may perform each cheque action. System Manager always can.",
+   "fieldname": "permission_section",
+   "fieldtype": "Section Break",
+   "label": "Action Permissions"
+  },
+  {
+   "fieldname": "action_permissions",
+   "fieldtype": "Table",
+   "label": "Action Permissions",
+   "options": "PDC Action Permission"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-27 19:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Post Dated Cheques Management",
+ "name": "PDC Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "role": "PDC Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "role": "Accounts Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 0,
+   "read": 1,
+   "role": "PDC Officer"
+  },
+  {
+   "permlevel": 0,
+   "read": 1,
+   "role": "PDC User"
+  },
+  {
+   "permlevel": 0,
+   "read": 1,
+   "role": "PDC Approver"
+  },
+  {
+   "permlevel": 0,
+   "read": 1,
+   "role": "PDC Auditor"
+  },
+  {
+   "permlevel": 0,
+   "read": 1,
+   "role": "PDC Data Entry"
+  },
+  {
+   "permlevel": 0,
+   "read": 1,
+   "role": "PDC Read Only"
+  },
+  {
+   "permlevel": 0,
+   "read": 1,
+   "role": "Accounts User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

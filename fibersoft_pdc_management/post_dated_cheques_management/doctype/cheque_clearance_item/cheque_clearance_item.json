@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-27 19:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "cheque",
+  "party_type",
+  "party",
+  "party_name",
+  "cheque_no",
+  "currency",
+  "cheque_amount",
+  "cb_1",
+  "exchange_rate",
+  "realized_amount",
+  "bank_charges",
+  "withholding_tax",
+  "bank_reference",
+  "journal_entry",
+  "previous_status"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "cheque",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cheque",
+   "options": "Post Dated Cheque",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "party_type",
+   "fieldtype": "Data",
+   "label": "Party Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Data",
+   "label": "Party",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "party_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Party Name",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "cheque_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cheque No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "cheque_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Cheque Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "exchange_rate",
+   "fieldtype": "Float",
+   "label": "Clearance Exchange Rate",
+   "precision": "9"
+  },
+  {
+   "columns": 1,
+   "description": "Amount actually credited / debited by the bank",
+   "fieldname": "realized_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Realized Amount",
+   "options": "currency"
+  },
+  {
+   "columns": 1,
+   "fieldname": "bank_charges",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Bank Charges",
+   "options": "currency"
+  },
+  {
+   "columns": 1,
+   "fieldname": "withholding_tax",
+   "fieldtype": "Currency",
+   "label": "Withholding Tax",
+   "options": "currency"
+  },
+  {
+   "fieldname": "bank_reference",
+   "fieldtype": "Data",
+   "label": "Bank Reference"
+  },
+  {
+   "fieldname": "journal_entry",
+   "fieldtype": "Link",
+   "label": "Clearance Entry",
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_status",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Previous Status",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-27 19:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Post Dated Cheques Management",
+ "name": "Cheque Clearance Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
